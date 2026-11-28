@@ -3,7 +3,7 @@
                     DevOps & Cloud Engineer (3.5+ years) • AWS • Azure • Kubernetes • Terraform • CI/CD • Observability 
                                 📍Dublin, Ireland • 🔗 LinkedIn • 📧 ujjineninagaravali@gmail.com
 
-**______________________________________________________________________________________________________________________________**
+**____________________________________________________________________________________________________________________________**
 **
 👩‍💻 About Me**
 
@@ -28,7 +28,7 @@ Supported Cyberlife, Pacific Life's life and annuity policy administration platf
 
 Received the DXC Champs Award (FY24 Q1) for delivery and operations work
 
-**------------------------------------------------------------------------------------------------------------------------------**
+**______________________________________________________________________________________________________________________________**
 
 **🧰 Tech Stack**
 
@@ -48,6 +48,8 @@ Received the DXC Champs Award (FY24 Q1) for delivery and operations work
 
 **Mainframe:** IBM z/OS, JCL, REXX, Endevor, TWS
 
+**______________________________________________________________________________________________________________________________**
+
 **👀 More About Me**
 
 🔭 **Currently working on**: CI/CD automation, containerised deployments and AWS infrastructure
@@ -55,6 +57,8 @@ Received the DXC Champs Award (FY24 Q1) for delivery and operations work
 👯 **Looking to collaborate on**: cloud migration, mainframe modernisation and DevOps tooling
 💬** Ask me about:** CI/CD pipelines, Kubernetes, Terraform, monitoring and mainframe operations
 📫 **How to reach me**: LinkedIn or email
+
+**______________________________________________________________________________________________________________________________**
 
 **🎓 Education & Certifications**
 
