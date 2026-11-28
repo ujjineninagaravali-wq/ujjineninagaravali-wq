@@ -3,12 +3,15 @@
                     DevOps & Cloud Engineer (3.5+ years) • AWS • Azure • Kubernetes • Terraform • CI/CD • Observability 
                                 📍Dublin, Ireland • 🔗 LinkedIn • 📧 ujjineninagaravali@gmail.com
 
+______________________________________________________________________________________________________________________________
 **
 👩‍💻 About Me**
 
 I'm a DevOps & Cloud Engineer with 3.5+ years in software delivery, release engineering and production operations, and an AWS Certified Cloud Practitioner. I hold an MSc in Cloud Computing from the National College of Ireland.
 
 I own the path from code to production: source control → CI/CD → containerisation → infrastructure as code → GitOps deployment → monitoring → incident response.
+
+______________________________________________________________________________________________________________________________
 
 **🔥 Highlights**
 
