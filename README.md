@@ -11,7 +11,7 @@ I'm a DevOps & Cloud Engineer with 3.5+ years in software delivery, release engi
 
 I own the path from code to production: source control → CI/CD → containerisation → infrastructure as code → GitOps deployment → monitoring → incident response.
 
-______________________________________________________________________________________________________________________________
+**______________________________________________________________________________________________________________________________**
 
 **🔥 Highlights**
 
@@ -27,6 +27,8 @@ Set up Prometheus alerts, Grafana dashboards and CloudWatch alarms for applicati
 Supported Cyberlife, Pacific Life's life and annuity policy administration platform on IBM z/OS — Endevor releases, TWS batch scheduling and L3 production support under ITIL
 
 Received the DXC Champs Award (FY24 Q1) for delivery and operations work
+
+**------------------------------------------------------------------------------------------------------------------------------**
 
 **🧰 Tech Stack**
 
