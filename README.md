@@ -29,8 +29,6 @@ DevSecOps: SonarQube, OWASP, Trivy
 Scripting & OS: Bash, Python, Linux, Git
 Mainframe: IBM z/OS, JCL, REXX, Endevor, TWS
 
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
-
 👀 More About Me
 🔭 Currently working on: CI/CD automation, containerised deployments and AWS infrastructure
 🌱 Currently learning: advanced Kubernetes, cloud security and platform engineering
