@@ -1,9 +1,13 @@
-                                         **Hi, I'm Naga Ravali Ujjineni 👋**
+<h1 align="center">Hi, I'm Naga Ravali Ujjineni 👋</h1>
+<p align="center">
+  DevOps & Cloud Engineer (3.5+ years) • AWS • Azure • Kubernetes • Terraform • CI/CD • Observability <br><br>
+  📍 Dublin, Ireland &nbsp;•&nbsp; 📧 <a href="mailto:ujjineninagaravali@gmail.com">ujjineninagaravali@gmail.com</a> &nbsp;•&nbsp;
+  📞 +353 0892746764 <br><br> <a href="https://www.linkedin.com/in/ravali13/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:ujjineninagaravali@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-                    DevOps & Cloud Engineer (3.5+ years) • AWS • Azure • Kubernetes • Terraform • CI/CD • Observability 
-                                📍Dublin, Ireland • 🔗 LinkedIn • 📧 ujjineninagaravali@gmail.com
+<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2E75B6&center=true&vCenter=true&width=700&lines=DevOps+%7C+AWS+%7C+Azure+%7C+Kubernetes;CI%2FCD+%7C+Jenkins+%7C+GitHub+Actions+%7C+Argo+CD;Terraform+%7C+Ansible+%7C+Prometheus+%7C+Grafana" alt="Typing SVG" /> </p>
 
-**____________________________________________________________________________________________________________________________**
+
 **
 
 👩‍💻 About Me**
