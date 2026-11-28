@@ -14,22 +14,34 @@ I own the path from code to production: source control → CI/CD → containeris
 
 Built and maintained Jenkins, GitHub Actions and Azure DevOps CI/CD pipelines for Java microservices on AWS EKS and Azure AKS
 Shifted security left with SonarQube quality gates, OWASP checks and Trivy image scanning, so insecure builds never reached production
+
 Ran blue-green and canary releases for zero-downtime upgrades, with Argo CD GitOps deployments
+
 Wrote Terraform for multi-region AWS infrastructure and Ansible playbooks for server configuration
+
 Set up Prometheus alerts, Grafana dashboards and CloudWatch alarms for application and cluster monitoring
+
 Supported Cyberlife, Pacific Life's life and annuity policy administration platform on IBM z/OS — Endevor releases, TWS batch scheduling and L3 production support under ITIL
+
 Received the DXC Champs Award (FY24 Q1) for delivery and operations work
 
 **🧰 Tech Stack**
 
-Cloud: AWS (EC2, S3, IAM, VPC, EKS, CloudWatch), Microsoft Azure (AKS, Azure DevOps)
-CI/CD & GitOps: Jenkins, GitHub Actions, Azure DevOps, Argo CD, Maven
-Containers & Orchestration: Docker, Kubernetes, Helm, Istio
-Infrastructure as Code: Terraform, Ansible
-Monitoring: Prometheus, Grafana, CloudWatch
-DevSecOps: SonarQube, OWASP, Trivy
-Scripting & OS: Bash, Python, Linux, Git
-Mainframe: IBM z/OS, JCL, REXX, Endevor, TWS
+**Cloud:** AWS (EC2, S3, IAM, VPC, EKS, CloudWatch), Microsoft Azure (AKS, Azure DevOps)
+
+**CI/CD & GitOps:** Jenkins, GitHub Actions, Azure DevOps, Argo CD, Maven
+
+**Containers & Orchestration:** Docker, Kubernetes, Helm, Istio
+
+**Infrastructure as Code:** Terraform, Ansible
+
+**Monitoring:** Prometheus, Grafana, CloudWatch
+
+**DevSecOps:** SonarQube, OWASP, Trivy
+
+**Scripting & OS:** Bash, Python, Linux, Git
+
+**Mainframe:** IBM z/OS, JCL, REXX, Endevor, TWS
 
 **👀 More About Me**
 
