@@ -1,4 +1,4 @@
-                                         Hi, I'm Naga Ravali Ujjineni 👋
+                                        ** Hi, I'm Naga Ravali Ujjineni 👋**********
 
                     DevOps & Cloud Engineer (3.5+ years) • AWS • Azure • Kubernetes • Terraform • CI/CD • Observability 
                                 📍Dublin, Ireland • 🔗 LinkedIn • 📧 ujjineninagaravali@gmail.com
